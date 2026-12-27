@@ -1,8 +1,8 @@
 % common language and font settings
-
-\usepackage[CJKchecksingle]{xeCJK}
-\punctstyle{plain}
-
+\ifXeTeX
+  \usepackage[CJKchecksingle]{xeCJK}
+  \punctstyle{plain}
+\fi
 % Adobe Legacy
 % \setmainfont{Adobe Garamond Pro}[Ligatures=TeX]
 % \setCJKmainfont{Adobe Song Std}[BoldFont={Adobe Heiti Std},ItalicFont={Adobe Kaiti Std}]
